@@ -1,1 +1,1 @@
-# Grading-Students-algo
+# Grading-Students-algo The program checks each student’s grade and applies rounding rules. If the grade is below 38, it stays the same, but if it’s close (within 2 points) to the next multiple of 5, it gets rounded up. Finally, it prints out the adjusted grades.
